@@ -1,7 +1,7 @@
 {
- "seq": 128,
- "ts": "2026-12-21T22:57:50-08:00",
- "board_hash": "e85e2dd8f492d709904da1351dfad533bd44a186f1e63defcc47fbb959da4b7f",
+ "seq": 129,
+ "ts": "2026-12-21T22:58:52-08:00",
+ "board_hash": "e4fc56ea1ef76369a42742eb3c52b5b26bb6fc8501f112be0cd26f65afb3ede5",
  "event_type": "board_changed",
- "signature": "r1bP51SF2OiZOFRPZ7OQbmdNG/YnSPMbzFRqGyVM3bHGIs91VUPw4m/xJ8x6KcjcsNffGwrNRZDRMWIbl3lwCw=="
+ "signature": "iu3+isyYVd+hiEw+UKy3cDll6zPbrAiHQgRo2wVfH4AWmvjm1bJ+BFR0kb7321OlTKtxEh8kGvTuAzQ0xHJFCQ=="
 }
